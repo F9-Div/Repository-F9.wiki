@@ -2,7 +2,7 @@
 |  NAME       |    ADDRESS     |     PHOTO       |     HOBBIES         |
 |:-----------:|:--------------:|:---------------:|:-------------------:|           
 |  RADHIKA    |   H.NO. 452,   |                 |       DRAWING       |
-|  KANCHI     |   SHERIGALLI   |                 |                     |
+|  KANCHI     |   SHERIGALLI   |  ![rk](https://user-images.githubusercontent.com/97151923/148648794-28532cd6-87c2-4af3-bffc-5617f311c63d.jpg)               |                     |
 |             |   BELGAUM      |                 |                     |
 |:-----------:|:--------------:|:---------------:|:-------------------:|                                                     
 |  TEJAS      |                |                 |                     |
