@@ -8,5 +8,5 @@
 |:-----------:|:--------------:|:---------------:|:-------------------:|
 |  NIKHIL SHETTI| NEAR AMBABHAVANI TEMPLE RAIBAG 591317| ![nk](https://user-images.githubusercontent.com/97151923/148673147-c57fd2b6-6d96-4b7e-9152-eb3be02d06bc.jpg)| PLAYING GAMES AND READING BOOKS|
 |:-----------:|:--------------:|:---------------:|:-------------------:|
-|   DEEPAK KAPAKSHI|           |                 |                     |  
+|   DEEPAK KAPASHI|PLOT NO 15 , KULKARNI LAYOUT, RAMTEERTH NAGAR    590016     |              |  WATCHING GAMING STREAMS                   |  
 |:-----------:|:--------------:|:---------------:|:-------------------:| 
