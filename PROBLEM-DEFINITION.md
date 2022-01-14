@@ -28,5 +28,9 @@
 
   ### 2.2 PROBLEM DEFINITION VERSION 2
 
+
+
+## 3. FUNCTIONS 
+
  
         
