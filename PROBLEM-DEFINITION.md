@@ -21,7 +21,7 @@
  | S.NO | QUESTIONS | ANSWERS |
  |:----:|:---------:|:-------:|
  | 1 | Easy to use | yes |
-| 2 | machine should be portable or fixed | 
+| 2 | machine should be portable or fixed | portable |
 | 3 | machine should be automatic | yes |
 | 4 | patters should made of  | Rangoli |
         
