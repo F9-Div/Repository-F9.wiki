@@ -17,11 +17,16 @@
 
 
 ## 2. OBJECTIVES
- 
+
+### 2.1 
  | S.NO | QUESTIONS | ANSWERS |
  |:----:|:---------:|:-------:|
  | 1 | Easy to use | yes |
 | 2 | machine should be portable or fixed | portable |
 | 3 | machine should be automatic | yes |
 | 4 | patters should made of  | Rangoli |
+
+  ### 2.2 PROBLEM DEFINITION VERSION 2
+
+ 
         
