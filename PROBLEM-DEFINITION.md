@@ -8,7 +8,8 @@
   | 1    | Size of machine |         | 
   | 2 | cost of machine | Rs 4000/-  | 
 | 3 | how many pattern it should be able to draw | 3-4 | 
-| 4 | how many colors should be included in pattern |   
+| 4 | how many colors should be included in pattern |
+| 5 | size of pattern | 6 in * 6 in |  
   
  
 ###    1.2 PROBLEM DEFINITION VERSION 1 
