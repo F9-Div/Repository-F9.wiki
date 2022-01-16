@@ -65,3 +65,16 @@ and most important machine should be handy in nature .
 Machine must be able to draw random patterns and also have sense of using appropriate quantity of rangoli . 
    After pattern is drawn it should send the signal to the user . 
           
+
+###  4.  PROBLEM DEINITION FINAL VERSION 
+
+The size of the machine should be 1ft*1ft*1ft* . The weight of machine should be around 4-5 kg .   
+     Machine should be able to draw 3-4 patterns of 6in*6in with 3-4 different colors . The machine cost should not exceed 4000/-. 
+         Machine should Rangoli to draw the patterns .
+    Machine should be semi automatic , portable 
+and most important machine should be handy in nature . 
+ Machine must be able to draw random patterns and also have sense of using appropriate quantity of rangoli . 
+   After pattern is drawn it should send the signal to the user . 
+            
+
+  
