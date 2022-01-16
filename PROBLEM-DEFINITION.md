@@ -1,4 +1,7 @@
- # **PROBLEM DEFINITION**
+ # **PROBLEM DEFINITION** 
+ | S.NO | QUESTIONS | ANSWERS | CATEGORY |
+ |:----:|:---------:|:-------:|:--------:|
+ | 1 |
      
    ## 1.  CONSTRAINTS
      
