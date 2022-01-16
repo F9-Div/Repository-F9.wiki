@@ -30,7 +30,7 @@ In order to create a working model,it is very important to understand the needs/
  
  ###    1.2 PROBLEM DEFINITION VERSION 1 
 
- The size of the machine should be 1ft*1ft*1ft* . The weight of machine should be around 4-5 kg .   
+ The size of the machine should be 1ft * 1ft * 1ft . The weight of machine should be around 4-5 kg .   
      Machine should be able to draw 3-4 patterns of 6in*6in with 3-4 different colors . The machine cost should not exceed 4000/-. 
         
 
@@ -71,7 +71,7 @@ Machine must be able to draw random patterns and also have sense of using approp
 
 ###  4.  PROBLEM DEINITION FINAL VERSION 
 
-The size of the machine should be 1ft*1ft*1ft* . The weight of machine should be around 4-5 kg .   
+The size of the machine should be 1ft * 1ft * 1ft . The weight of machine should be around 4-5 kg .   
      Machine should be able to draw 3-4 patterns of 6in*6in with 3-4 different colors . The machine cost should not exceed 4000/-. 
          Machine should Rangoli to draw the patterns .
     Machine should be semi automatic , portable 
