@@ -39,4 +39,7 @@
 
  ## 3. FUNCTIONS
    ### 3.1
+   | S.NO | QUESTIONS | ANSWERS | CATEGORY |
+   |:----:|:---------:|:-------:|:--------:|
+   | 1 | 
           
