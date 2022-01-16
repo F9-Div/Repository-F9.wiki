@@ -1,7 +1,7 @@
  # **PROBLEM DEFINITION** 
  | S.NO | QUESTIONS | ANSWERS | CATEGORY |
  |:----:|:---------:|:-------:|:--------:|
- | 1 | size of machine |  | constraint |
+ | 1 | size of machine | 1ft * 1ft * 1ft | constraint |
  | 2 | sense of drawing random pattern | yes | function | 
  | 3 | easy to use | yes | objective | 
  | 4 | cost of machine | Rs 4000/- | constraint |
@@ -27,11 +27,8 @@
  
  ###    1.2 PROBLEM DEFINITION VERSION 1 
 
-
-      ** The size of the machine should be 1ft*1ft*1ft* .**
-       **The weight of machine should be around 4-5 kg .**
-        **Machine should be able to draw 3-4 patterns of 6in*6in with 3-4 different colors . **
-       **The machine cost should not exceed 4000/-. **
+ The size of the machine should be 1ft*1ft*1ft* . The weight of machine should be around 4-5 kg .   
+     Machine should be able to draw 3-4 patterns of 6in*6in with 3-4 different colors . The machine cost should not exceed 4000/-. 
         
 
 
@@ -47,9 +44,10 @@
  | 4 | patters should made of  | Rangoli | objective |
 
    ### 2.2 PROBLEM DEFINITION VERSION 2
-   ** Machine should Rangoli to draw the patterns .**
-    **Machine should be semi automatic , portable **
-**and most important machine should be handy in nature . **
+   
+  Machine should Rangoli to draw the patterns .
+    Machine should be semi automatic , portable 
+and most important machine should be handy in nature . 
    
 
 
