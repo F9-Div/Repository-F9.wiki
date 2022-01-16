@@ -10,7 +10,7 @@
 | 3 |  |
 
  ### OUTPUT 
-| S.NO | output |
+| S.NO | OUTPUT |
 |:----:|:------:|
 | 1    | drawn pattern |
 | 2   | indication of end process | 
