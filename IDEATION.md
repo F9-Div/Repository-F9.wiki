@@ -2,14 +2,14 @@
 
 ##  **ENGINEERING DESIGN**
 
-   INPUT 
+  ###  INPUT 
  | S.NO | INPUT |
  |:----:|:-----:|
  | 1    | Rangoli |
 | 2 | Pattern  | 
 | 3 |  |
 
- OUTPUT 
+ ### OUTPUT 
 | S.NO | output |
 |:----:|:------:|
 | 1    | drawn pattern |
