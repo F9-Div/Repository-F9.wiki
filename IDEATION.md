@@ -29,3 +29,7 @@
   | 5 | able to drawn random pattern | 
   | 6 | accurate and precise pattern to be drawn | 
   | 7 | indication of end point |
+
+  ### **FUNCTION TREE**
+![FUNCTION TREE](https://user-images.githubusercontent.com/97151923/149661280-a57fc2fb-2f7d-45b7-81fc-700e9a54d459.png)
+    
