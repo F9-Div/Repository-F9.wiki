@@ -14,3 +14,10 @@
 |:----:|:------:|
 | 1    | drawn pattern |
 | 2   | indication of end process | 
+
+
+ ###  **FUNCTION DECOMPOSITION**
+
+  | S.NO |  SUB FUNCTIONS |
+  |:----:|:--------------:|
+  | 1 |  
