@@ -22,4 +22,10 @@
 
   | S.NO |  SUB FUNCTIONS |
   |:----:|:--------------:|
-  | 1 |  
+  | 1 | sense of start and end point |
+  | 2 | knowing the size of pattern to be drawn | 
+  | 3 | colon to be used |
+  | 4 | quantity of rangoli to be used |
+  | 5 | able to drawn random pattern | 
+  | 6 | accurate and prime pattern to be drawn | 
+  | 7 | indication of end point |
