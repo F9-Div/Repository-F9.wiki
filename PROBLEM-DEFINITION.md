@@ -42,6 +42,6 @@
    | S.NO | QUESTIONS | ANSWERS | CATEGORY |
    |:----:|:---------:|:-------:|:--------:|
    | 1 | sense of drawing random pattern | yes | function |
-   | 2 | sense of using using appropriate quantity of rangoli | yes | function |
+   | 2 | sense of using appropriate quantity of rangoli | yes | function |
    | 3 | should the machine indicate the end process | yes | function | 
           
