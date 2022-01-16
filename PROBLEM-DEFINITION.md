@@ -33,10 +33,14 @@
   |:----:|:---------:|:-------:|:--------:|
   | 1 | Easy to use | yes | objective |
  | 2 | machine should be portable or fixed | portable | objective |
- | 3 | machine should be automatic | yes | objective |
+ | 3 | machine should be automatic/ semi automatic | semi automatic | objective |
  | 4 | patters should made of  | Rangoli | objective |
 
    ### 2.2 PROBLEM DEFINITION VERSION 2
+   ** Machine should Rangoli to draw the patterns .**
+    **Machine should be semi automatic , portable **
+**and most important machine should be handy in nature . **
+   
 
 
 
