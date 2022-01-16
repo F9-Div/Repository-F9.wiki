@@ -5,7 +5,7 @@
   ###  INPUT 
  | S.NO | INPUT |
  |:----:|:-----:|
- | 1    | Rangoli |
+ | 1    | Rangoli colors |
 | 2 | Pattern  | 
 | 3 |  |
 
