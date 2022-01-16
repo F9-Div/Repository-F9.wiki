@@ -18,10 +18,10 @@
  ###    1.2 PROBLEM DEFINITION VERSION 1 
 
 
-      ** the size of the machine should be 1ft*1ft*1ft* .**
-       **the weight of machine should be around 4-5 kg .**
-        **machine should be able to draw 3-4 patterns of 6in*6in with 3-4 different colors . **
-       **the machine cost should not exceed 4000/-. **
+      ** The size of the machine should be 1ft*1ft*1ft* .**
+       **The weight of machine should be around 4-5 kg .**
+        **Machine should be able to draw 3-4 patterns of 6in*6in with 3-4 different colors . **
+       **The machine cost should not exceed 4000/-. **
         
 
 
