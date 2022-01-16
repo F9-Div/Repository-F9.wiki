@@ -59,4 +59,9 @@ and most important machine should be handy in nature .
    | 1 | sense of drawing random pattern | yes | function |
    | 2 | sense of using appropriate quantity of rangoli | yes | function |
    | 3 | should the machine indicate the end process | yes | function | 
+
+### 3.2 PROBLEM DEFINATION VERSION 3
+
+Machine must be able to draw random patterns and also have sense of using appropriate quantity of rangoli . 
+   After pattern is drawn it should send the signal to the user . 
           
