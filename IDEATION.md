@@ -7,7 +7,7 @@
  |:----:|:-----:|
  | 1    | Rangoli colors |
 | 2 | Pattern  | 
-| 3 |  |
+
 
  ### OUTPUT 
 | S.NO | OUTPUT |
