@@ -16,8 +16,8 @@ In order to create a working model ,it is very important to understand the needs
  | 7 | how many pattern it should be able to draw | 3-4 | constraint |
  | 8 | machine should be automatic | yes | objective |
  | 9 | machine should be portable or fixed | portable | objective |
- | 10 | how many colors should be included in pattern |  | constraint |
- | 11 | pattern should made of | rangoli | objective |
+ | 10 | how many colors should be included in pattern | 3-4  | constraint |
+ | 11 | Machine should use rangoli to draw patterns  | rangoli | objective |
      
    ## 1.  CONSTRAINTS
      
