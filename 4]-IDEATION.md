@@ -37,7 +37,7 @@
 |:---------:|:-------:|:-------:|:-------:|:-------:|
 | SENSING  |ultrasonic sensor ![image](https://user-images.githubusercontent.com/97151923/149931573-0c3e96ff-2f8e-4cdd-a789-5b4d7a88e222.png) |photoelectric sensor ![image](https://user-images.githubusercontent.com/97151923/149928475-f9336534-1d18-46e0-8b4f-b59eee30a309.png) | IR Sensor ![image](https://user-images.githubusercontent.com/97151923/149928563-d18ab1c0-78cb-48ed-b85e-416c233a860c.png) |   proximity sensor ![image](https://user-images.githubusercontent.com/97151923/149928313-5180161c-6b95-49fb-ad49-e1e3c00231f9.png)|
 | SELECTING RANDOM PATTERNS | Arduino Nano ![image](https://user-images.githubusercontent.com/97151923/149933803-b115286a-37b4-4dbf-ba89-da0326acac85.png)| Pocket Beagle ![image](https://user-images.githubusercontent.com/97151923/149927715-47ac4102-6f3b-40de-8b05-307afad25a38.png) | Node MCU v2 ![image](https://user-images.githubusercontent.com/97151923/149927917-5c7869e6-e0ad-4d58-b7f0-6aa1cb6b2a57.png)|Seeeduino Nano ![image](https://user-images.githubusercontent.com/97151923/149928109-3c7f796b-66b6-42c7-98ea-7f076c28cbcb.png)|
-| DRAWING PATTERN | 3D printed arms ![arms](https://user-images.githubusercontent.com/97151923/149937500-600f85fb-3363-4da5-b750-b90cad118f94.jpg)| robotic arms | 
+| DRAWING PATTERN | 3D printed arms ![arms](https://user-images.githubusercontent.com/97151923/149937500-600f85fb-3363-4da5-b750-b90cad118f94.jpg)| robotic arms ![image](https://user-images.githubusercontent.com/97151923/149937703-a080f900-b34d-4e48-b6a0-2e27c11195ae.png) | 
 | MOTORS |
 | INDICATION OF END PROCESS |
 
