@@ -35,7 +35,7 @@
   ### **MORPHOLOGY CHART**
 | FUNCTIONS | MEANS 1 | MEANS 2 | MEANS 3 | MEANS 4 |
 |:---------:|:-------:|:-------:|:-------:|:-------:|
-| SENSING  |ultrasonic sensor![image](https://user-images.githubusercontent.com/97151923/149928687-fd5f7d4e-1108-4c06-a868-f6abd4c279fe.png)|IR sensor    | photoelectric sensor    |   proximity sensor     |
+| SENSING  |ultrasonic sensor![image](https://user-images.githubusercontent.com/97151923/149928687-fd5f7d4e-1108-4c06-a868f6abd4c279fe.png)|photoelectric sensor  | IR Sensor ![image](https://user-images.githubusercontent.com/97151923/149928563-d18ab1c0-78cb-48ed-b85e-416c233a860c.png) |   proximity sensor    |
 | SELECTING RANDOM PATTERNS |
 | DRAWING PATTERN |
 | MOTORS |
