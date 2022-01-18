@@ -41,4 +41,8 @@
 | MOTORS | AC motor ![image](https://user-images.githubusercontent.com/97151923/149938816-190de602-7efc-4ac2-92ea-2f532c1f68be.png)| DC motor ![image](https://user-images.githubusercontent.com/97151923/149939052-26b80476-54f0-494b-a0e4-551f0a719ca8.png) |
 | INDICATION OF END PROCESS | LED ![image](https://user-images.githubusercontent.com/97151923/149927221-8b58606e-aca8-40ad-b390-4334c4589f0d.png) | Buzzer ![image](https://user-images.githubusercontent.com/97151923/149938463-d1c87606-d055-466c-904d-62b89877dd28.png) | process indicator ![image](https://user-images.githubusercontent.com/97151923/149927363-2ef065d1-04cc-4ce8-a283-db5fbdf1ed75.png)|
 
+## **DESIGNS**
+
+
+
     
