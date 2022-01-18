@@ -36,7 +36,7 @@
 | FUNCTIONS | MEANS 1 | MEANS 2 | MEANS 3 | MEANS 4 |
 |:---------:|:-------:|:-------:|:-------:|:-------:|
 | SENSING  |ultrasonic sensor ![image](https://user-images.githubusercontent.com/97151923/149931573-0c3e96ff-2f8e-4cdd-a789-5b4d7a88e222.png) |photoelectric sensor ![image](https://user-images.githubusercontent.com/97151923/149928475-f9336534-1d18-46e0-8b4f-b59eee30a309.png) | IR Sensor ![image](https://user-images.githubusercontent.com/97151923/149928563-d18ab1c0-78cb-48ed-b85e-416c233a860c.png) |   proximity sensor ![image](https://user-images.githubusercontent.com/97151923/149928313-5180161c-6b95-49fb-ad49-e1e3c00231f9.png)|
-| SELECTING RANDOM PATTERNS | Arduino Nano | Pocket Beagle | Node MCU v2 | Seeeduino Nano |
+| SELECTING RANDOM PATTERNS | Arduino Nano | Pocket Beagle | Node MCU v2 | Seeeduino Nano ![image](https://user-images.githubusercontent.com/97151923/149928109-3c7f796b-66b6-42c7-98ea-7f076c28cbcb.png)|
 | DRAWING PATTERN |
 | MOTORS |
 | INDICATION OF END PROCESS |
