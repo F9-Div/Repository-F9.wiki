@@ -35,5 +35,10 @@
   ### **MORPHOLOGY CHART**
 | FUNCTIONS | MEANS 1 | MEANS 2 | MEANS 3 | MEANS 4 |
 |:---------:|:-------:|:-------:|:-------:|:-------:|
+| SENSING  | 
+| SELECTING RANDOM PATTERNS |
+| DRAWING PATTERN |
+| MOTORS |
+| INDICATION OF END PROCESS |
 
     
