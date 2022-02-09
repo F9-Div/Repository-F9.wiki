@@ -1,0 +1,62 @@
+# **CONCEPT SELECTION**
+
+## **OBJECTIVE** 
+
+| SL.NO | OBJECTIVES |
+|:-----:|:----------:|
+| 1] |  SAFETY |
+| 2] |  COST |
+| 3] |  EASY TO USE | 
+| 4] | MAINTANCE |
+| 5] | INSTALLATION | 
+| 6] | SPACE |
+| 7] | AESTHETICS |
+
+### **WEIGHTAGE FOR PRIORITIZED OBJECTIVES**
+
+| SL.NO | OBJECTIVE | WEIGHTAGE |
+|:-----:|:----------:|:--------:|
+| 1] |  Safety |  9 |
+| 2] |  Cost | 2 |
+| 3] |  Easy to use  | 3 |
+| 4] | Maintenance | 5 |
+| 5] | Installation | 1 |
+| 6] | Space | 6 |
+| 7] | Aesthetic | 4 |
+
+## **PUGH CHART**
+
+| OBJECT | WEIGHTAGE | DESIGN 1 | DESIGN 2 | DESIGN 3 | DESIGN 4 | DESIGN 5 |
+|:------:|:---------:|:--------:|:--------:|:--------:|:--------:|:--------:|
+| Safety | 9 | + | ++ | Datum | + | + |
+| Cost | 2 | - | ++ | Datum | - | -- |
+| Easy To Use | 3 | + | - | Datum | - | + |
+| Maintenance | 5 | - | + | Datum | -- | - |
+| Installation | 1 | + | + | Datum | + | + |
+| Space | 6 | ++ | + | Datum | + | + |
+| Aesthetic | 4 | + | ++ | Datum | + | ++ |
+| +Score |  | 29 | 42 |  | 20 | 27 |
+| -Score |  | 7 | 3 |  | 15 | 9 |
+| score |  | 22 | 39 | 0 | 5 | 18 |
+
+
+
+### **SELECTED DESIGN**
+
+![de](https://user-images.githubusercontent.com/97151923/152002582-0f39dc6a-143c-44a3-beff-d7ba32ff1979.png) ![WhatsApp Image 2022-02-02 at 11 52 16 AM (1)](https://user-images.githubusercontent.com/97151820/152104732-98b8f269-3aeb-4fbd-8a7e-690642197b60.jpeg)
+
+https://youtu.be/xp7MkqE4xIw?t=197
+
+### **JUSTIFICATION FOR SELECTED DESIGN**
+
+|SL.NO | OBJECTIVES |  SCORE GIVEN | JUSTIFICATION | 
+|:----:|:----------:|:------------:|:-------------:|
+| 1 |  safety| 18 | it is a fully controlled bot and safe to use |
+| 2 |  cost | 4 | components won't cost much |
+| 3 |  easy to use | -3 | machine is semiautomatic  , we have to  place or change the position of holder manually |
+| 4 |  maintenance | 5 | need less maintenance |
+| 5 |  installation | 1 | machine is portable | 
+| 6 |  space | 6 | size of machine is according to the clients need |
+| 7 |  aesthetic | 4 | quite good looking {can be made more aesthetic by adding coloured LEDS}
+                     
+
